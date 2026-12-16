@@ -2,19 +2,19 @@
 class Apeirogon < Formula
   desc "Share a keyboard, mouse and clipboard across machines"
   homepage "https://github.com/PuppetMaster2k/apeirogon"
-  version "0.44.6"
+  version "0.45.0"
   license "GPL-3.0-or-later"
 
   on_macos do
     depends_on arch: :arm64
-    url "https://github.com/PuppetMaster2k/apeirogon/releases/download/v0.44.6/apeirogon-v0.44.6-aarch64-apple-darwin.tar.gz"
-    sha256 "0e5722ee37ad02f8abd9cce3f8b55aced43d901299dd9c011cc376ab8210d3e6"
+    url "https://github.com/PuppetMaster2k/apeirogon/releases/download/v0.45.0/apeirogon-v0.45.0-aarch64-apple-darwin.tar.gz"
+    sha256 "5b6c2f9e21f27866eecdfa58f4d9f236aed0976ad1077b263bc699346d78f393"
   end
 
   on_linux do
     depends_on arch: :x86_64
-    url "https://github.com/PuppetMaster2k/apeirogon/releases/download/v0.44.6/apeirogon-v0.44.6-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "0a04e3488b778e189a3ebb76ace49fb81de8fbf8bb89439ce453dd9ad63b8249"
+    url "https://github.com/PuppetMaster2k/apeirogon/releases/download/v0.45.0/apeirogon-v0.45.0-x86_64-unknown-linux-gnu.tar.gz"
+    sha256 "e78ef1052c83ecae445f74ef1077ba434b8cd3dada30c6e2200249a44e5ff355"
   end
 
   def install
